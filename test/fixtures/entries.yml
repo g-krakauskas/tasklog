@@ -1,0 +1,29 @@
+# Read about fixtures at https://api.rubyonrails.org/classes/ActiveRecord/FixtureSet.html
+
+one:
+  week: MyString
+  one: MyString
+  two: MyString
+  three: MyString
+  four: MyString
+  five: MyString
+  six: MyString
+  seven: MyString
+  eight: MyString
+  nine: MyString
+  ten: MyString
+  goal: MyString
+
+two:
+  week: MyString
+  one: MyString
+  two: MyString
+  three: MyString
+  four: MyString
+  five: MyString
+  six: MyString
+  seven: MyString
+  eight: MyString
+  nine: MyString
+  ten: MyString
+  goal: MyString
