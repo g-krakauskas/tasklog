@@ -1,62 +1,20 @@
-<div id="<%= dom_id entry %>">
-  <p>
-    <strong>Week:</strong>
-    <%= entry.week %>
-  </p>
+<div class="entry-card">
 
-  <p>
-    <strong>One:</strong>
-    <%= entry.one %>
-  </p>
+  <h2>🌷 my tasks for week <strong><%= @entry.week %></strong></h2>
 
-  <p>
-    <strong>Two:</strong>
-    <%= entry.two %>
-  </p>
+  <ul class="entry-details">
+    <li><strong>monday:</strong> <%= @entry.one %></li>
+    <li><strong>tuesday:</strong> <%= @entry.two %></li>
+    <li><strong>wednesday:</strong> <%= @entry.three %></li>
+    <li><strong>thursday:</strong> <%= @entry.four %></li>
+    <li><strong>friday:</strong> <%= @entry.five %></li>
+    <li><strong>saturday:</strong> <%= @entry.six %></li>
+    <li><strong>sunday:</strong> <%= @entry.seven %></li>
+  </ul>
 
-  <p>
-    <strong>Three:</strong>
-    <%= entry.three %>
-  </p>
-
-  <p>
-    <strong>Four:</strong>
-    <%= entry.four %>
-  </p>
-
-  <p>
-    <strong>Five:</strong>
-    <%= entry.five %>
-  </p>
-
-  <p>
-    <strong>Six:</strong>
-    <%= entry.six %>
-  </p>
-
-  <p>
-    <strong>Seven:</strong>
-    <%= entry.seven %>
-  </p>
-
-  <p>
-    <strong>Eight:</strong>
-    <%= entry.eight %>
-  </p>
-
-  <p>
-    <strong>Nine:</strong>
-    <%= entry.nine %>
-  </p>
-
-  <p>
-    <strong>Ten:</strong>
-    <%= entry.ten %>
-  </p>
-
-  <p>
-    <strong>Goal:</strong>
-    <%= entry.goal %>
-  </p>
-
+  <div class="entry-actions">
+    <%= link_to "✏️ Edit this entry", edit_entry_path(@entry), class: "action-link" %> |
+    <%= link_to "📂 Back to entries", entries_path, class: "action-link" %> |
+    <%= link_to "🗑️ Delete", entry_path(@entry), method: :delete, data: { confirm: "Are you sure?" }, class: "delete-link" %>
+  </div>
 </div>

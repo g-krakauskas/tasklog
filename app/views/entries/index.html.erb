@@ -1,16 +1,6 @@
-
 <% content_for :title, "Entries" %>
 
-<h1>Entries</h1>
-
-<div id="entries">
-  <% @entries.each do |entry| %>
-    <%= render entry %>
-    <p>
-      <%= link_to "Show this entry", entry %>
-    </p>
-  <% end %>
+<div class="entry-box">
+  <h2 class="entry-header">make ur next list here!</h2>
+  <%= link_to "new entry", new_entry_path, class: "new-entry-button" %>
 </div>
-
-
-<%= link_to "New entry", new_entry_path %>

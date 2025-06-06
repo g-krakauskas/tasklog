@@ -8,3 +8,207 @@
  *
  * Consider organizing styles into separate files for maintainability.
  */
+
+
+:root {
+    --bulma-primary-h: 303deg;
+    --bulma-primary-l: 88%;
+    --bulma-link-h: 0deg;
+    --bulma-link-l: 24%;
+    --bulma-info-h: 345deg;
+    --bulma-info-l: 45%;
+    --bulma-success-h: 157deg;
+    --bulma-warning-h: 236deg;
+    --bulma-danger-h: 274deg;
+    --bulma-danger-l: 47%;
+}
+
+.title-banner {
+    background-color: rgba(185, 139, 255, 0.3);
+    /* soft translucent purple */
+    padding: 2rem 3rem;
+    border-radius: 1rem;
+    text-align: center;
+    /* center the text inside */
+    margin-bottom: 2rem;
+    box-shadow: 0 4px 12px rgba(128, 0, 128, 0.1);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.main-title {
+    font-family: 'Crimson Pro', Georgia, serif;
+    font-weight: 700;
+    font-size: 3.5rem;
+    /* big size */
+    color: white;
+    /* deep plum */
+    margin: 0;
+    line-height: 1.1;
+}
+
+.entry-box {
+    background-color: rgba(173, 216, 230, 0.3);
+    /* light blue transparent */
+    color: white;
+    font-family: Georgia, serif;
+    padding: 2rem;
+    border-radius: 1rem;
+    margin-bottom: 2rem;
+    max-width: 400px;
+    text-align: center;
+    margin-left: auto;
+    margin-right: auto;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1.5rem;
+    /* space between header and button */
+}
+
+.entry-header {
+    margin: 0;
+    font-size: 1.5rem;
+    font-weight: 600;
+    color: white;
+}
+
+.new-entry-button {
+    background-color: white;
+    color: #3399ff;
+    /* blue text to match the box border */
+    font-family: Georgia, serif;
+    font-weight: bold;
+    padding: 0.75rem 1.5rem;
+    border-radius: 0.75rem;
+    border: 2px solid #3399ff;
+    /* blue border */
+    cursor: pointer;
+    text-decoration: none;
+    display: inline-block;
+    transition: background-color 0.3s ease, color 0.3s ease, border-color 0.3s ease;
+}
+
+.new-entry-button:hover {
+    background-color: #3399ff;
+    /* blue background on hover */
+    color: #ff3399;
+    /* hot pink text on hover */
+    border-color: #ff3399;
+    /* hot pink border on hover */
+
+}
+
+.form-container {
+    background-color: rgba(255, 192, 203, 0.3);
+    /* pale pink translucent */
+    border: 3px solid #ff3399;
+    /* hot pink border */
+    border-radius: 1rem;
+    padding: 2rem;
+    max-width: 600px;
+    margin: 2rem auto;
+    font-family: Georgia, serif;
+}
+
+.form-group {
+    margin-bottom: 1.2rem;
+}
+
+.form-label {
+    font-weight: bold;
+    font-style: italic;
+    display: block;
+    margin-bottom: 0.4rem;
+    color: #a0e8fd;
+    /* hot pink-ish */
+}
+
+.form-input {
+    width: 100%;
+    padding: 0.5rem 1rem;
+    font-family: Georgia, serif;
+    font-weight: normal;
+    font-style: normal;
+    background-color: rgba(102, 51, 102, 0.5);
+    /* translucent plum */
+    border: 1.5px solid white;
+    border-radius: 0.5rem;
+    color: white;
+    outline: none;
+    transition: background-color 0.3s ease, border-color 0.3s ease;
+}
+
+.form-input:focus {
+    background-color: rgba(102, 51, 102, 0.7);
+    border-color: #ff3399;
+    color: white;
+}
+
+.form-submit {
+    background-color: #ff3399;
+    color: white;
+    border: none;
+    font-family: Georgia, serif;
+    font-weight: bold;
+    padding: 0.75rem 1.75rem;
+    border-radius: 0.75rem;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    display: block;
+    margin: 1rem auto 0 auto;
+    max-width: 150px;
+}
+
+.form-submit:hover {
+    background-color: #b30059;
+}
+
+.entry-card {
+  background-color: rgba(255, 192, 203, 0.3); /* translucent pale pink */
+  border: 2px solid hotpink;
+  border-radius: 16px;
+  padding: 24px;
+  color: white;
+  font-family: Georgia, serif;
+  max-width: 600px;
+  margin: 40px auto;
+}
+
+.entry-card h2 {
+  font-size: 1.8em;
+  margin-bottom: 20px;
+  color: #ffc9f0;
+}
+
+.entry-details {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 20px 0;
+}
+
+.entry-details li {
+  margin-bottom: 10px;
+}
+
+.entry-actions {
+  margin-top: 20px;
+}
+
+.action-link {
+  color: #add8e6;
+  text-decoration: none;
+  margin-right: 10px;
+  font-weight: bold;
+}
+
+.action-link:hover {
+  text-decoration: underline;
+}
+
+.delete-link {
+  color: #ff4d6d;
+  font-weight: bold;
+}
